@@ -6,15 +6,23 @@ const dishes = [
     name: 'Paneer Tikka Masala',
     description: 'Creamy and rich tomato-based curry with succulent pieces of paneer.',
     price: 450,
-    imageUrl: 'https://picsum.photos/400/300?random=2',
+    imageUrl: 'https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?w=800&q=80',
     rating: 5,
+    images: [
+      'https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?w=800&q=80',
+      'https://images.unsplash.com/photo-1596797038530-2c107229654b?w=800&q=80'
+    ],
   },
   {
     name: 'Hyderabadi Biryani',
     description: 'Aromatic basmati rice cooked with tender meat and a blend of exotic spices.',
     price: 650,
-    imageUrl: 'https://picsum.photos/400/300?random=3',
+    imageUrl: 'https://images.unsplash.com/photo-1626804475177-8968295b314d?w=800&q=80',
     rating: 5,
+    images: [
+      'https://images.unsplash.com/photo-1626804475177-8968295b314d?w=800&q=80',
+      'https://images.unsplash.com/photo-1631515243349-ae50231775b8?w=800&q=80'
+    ],
   },
   {
     name: 'Dal Makhani',
@@ -27,8 +35,12 @@ const dishes = [
     name: 'Chocolate Lava Cake',
     description: 'Decadent chocolate cake with a gooey, molten center, served with vanilla ice cream.',
     price: 300,
-    imageUrl: 'https://picsum.photos/400/300?random=5',
+    imageUrl: 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800&q=80',
     rating: 5,
+    images: [
+      'https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800&q=80',
+      'https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=800&q=80'
+    ],
   },
   {
     name: 'Butter Chicken',
